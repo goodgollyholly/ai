@@ -83,6 +83,9 @@
   "pnpm": {
     "onlyBuiltDependencies": [
       "esbuild"
-    ]
+    ],
+    "overrides": {
+      "cross-spawn": "7.1.2"
+    }
   }
 }
